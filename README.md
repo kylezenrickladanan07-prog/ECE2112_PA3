@@ -16,3 +16,6 @@ Both of these problems are centered around the cars.csv file.
      c. How many cylinders (‘cyl’) does the car model ‘Camaro Z28’ have?
      d. Determine how many cylinders (‘cyl’) and what gear type (‘gear’) do the car models ‘Mazda RX4 Wag’, ‘Ford Pantera L’ and ‘Honda Civic’ have.
 
+How to Run:
+- Download the repository
+- Run it in Jupyter Notebook (all files must be within one folder)
